@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Petbook IQ — UI/UX Mockup</title>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<div class="header">
+  <div class="logo">
+    <div class="logo-icon">P</div>
+    <div class="logo-text">Petbook <span>IQ</span></div>
+  </div>
+  <p>UI/UX Mockup — Mobile MVP: Create, Add, Share, Open</p>
+</div>
+
+<div class="flow-bar">
+  <div class="flow-step active"><span class="num">1</span> Create</div>
+  <span class="flow-arrow">→</span>
+  <div class="flow-step active"><span class="num">2</span> Add info</div>
+  <span class="flow-arrow">→</span>
+  <div class="flow-step active"><span class="num">3</span> Share</div>
+  <span class="flow-arrow">→</span>
+  <div class="flow-step active"><span class="num">4</span> Open</div>
+</div>
+
+<div class="screens">
+
+  <!-- ═══ SCREEN 1: CREATE ═══ -->
+  <div class="phone-wrap">
+    <div class="phone-label">Screen 1 <span class="badge create">Create</span></div>
+    <div class="phone">
+      <div class="phone-screen">
+        <div class="status-bar">
+          <span>9:41</span>
+          <div class="right">●●●● ᐊ</div>
+        </div>
+        <div class="nav-bar">
+          <div class="nav-back"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 18l-6-6 6-6"/></svg></div>
+          <span class="nav-title">New pet</span>
+          <span class="nav-action" style="visibility:hidden">x</span>
+        </div>
+        <div class="photo-upload">
+          <span class="plus">+</span>
+          Photo
+        </div>
+        <div class="form-section">
+          <div class="form-group">
+            <label class="form-label">Pet name</label>
+            <input class="form-input filled" value="Max" readonly>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">Species</label>
+              <select class="form-select filled" disabled><option>Dog</option></select>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Breed</label>
+              <input class="form-input filled" value="Golden Retriever" readonly>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">Age</label>
+              <input class="form-input" value="3 years" readonly>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Weight</label>
+              <input class="form-input" value="32 kg" readonly>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Microchip ID (optional)</label>
+            <input class="form-input" placeholder="e.g. 985112000456789" readonly>
+          </div>
+          <button class="btn-primary">Continue to health info →</button>
+        </div>
+        <div class="home-bar"><div class="bar"></div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══ SCREEN 2: HEALTH RECORDS ═══ -->
+  <div class="phone-wrap">
+    <div class="phone-label">Screen 2 <span class="badge health">Health</span></div>
+    <div class="phone">
+      <div class="phone-screen">
+        <div class="status-bar">
+          <span>9:41</span>
+          <div class="right">●●●● ᐊ</div>
+        </div>
+        <div class="nav-bar">
+          <div class="nav-back"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 18l-6-6 6-6"/></svg></div>
+          <span class="nav-title">Health records</span>
+          <span class="nav-action">+ Add</span>
+        </div>
+        <div class="mini-header">
+          <div class="mini-avatar">🐕</div>
+          <div>
+            <div class="mini-name">Max</div>
+            <div class="mini-detail">Golden Retriever · 3 yrs · 32 kg</div>
+          </div>
+        </div>
+        <div class="tags">
+          <span class="tag active">All</span>
+          <span class="tag">Vaccines</span>
+          <span class="tag">Vet visits</span>
+          <span class="tag">Allergies</span>
+        </div>
+        <div style="padding: 0 14px;">
+          <div class="health-card">
+            <div class="health-icon vax">💉</div>
+            <div class="health-info">
+              <div class="title">Rabies vaccine</div>
+              <div class="detail">Dr. Mehta · Next: 12 Jan 2027</div>
+            </div>
+          </div>
+          <div class="health-card" style="border-left-color: var(--purple);">
+            <div class="health-icon wt">⚖️</div>
+            <div class="health-info">
+              <div class="title">Weight check</div>
+              <div class="detail">32.4 kg — healthy range</div>
+            </div>
+          </div>
+          <div class="health-card" style="border-left-color: var(--coral);">
+            <div class="health-icon alg">⚠️</div>
+            <div class="health-info">
+              <div class="title">Allergy: Chicken</div>
+              <div class="detail">Mild skin reaction · Noted Feb 2026</div>
+            </div>
+          </div>
+          <div class="health-card">
+            <div class="health-icon vax">💊</div>
+            <div class="health-info">
+              <div class="title">Deworming</div>
+              <div class="detail">Drontal Plus · Next: 1 Jun 2026</div>
+            </div>
+          </div>
+        </div>
+        <div style="padding: 8px 14px 0;">
+          <button class="btn-primary">Generate shareable link →</button>
+        </div>
+        <div class="home-bar"><div class="bar"></div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══ SCREEN 3: SHARE LINK ═══ -->
+  <div class="phone-wrap">
+    <div class="phone-label">Screen 3 <span class="badge share">Share</span></div>
+    <div class="phone">
+      <div class="phone-screen">
+        <div class="status-bar">
+          <span>9:42</span>
+          <div class="right">●●●● ᐊ</div>
+        </div>
+        <div class="nav-bar">
+          <div class="nav-back"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 18l-6-6 6-6"/></svg></div>
+          <span class="nav-title">Share profile</span>
+          <span class="nav-action" style="visibility:hidden">x</span>
+        </div>
+        <div class="success-state">
+          <div class="success-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#1D9E75" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
+          </div>
+          <div class="title">Link is ready!</div>
+          <div class="desc">Anyone with this link can view Max's profile instantly — no login needed.</div>
+        </div>
+        <div style="padding-top:12px;">
+          <div class="share-link-box">
+            <span class="link">petbook.iq/max-golden-3f8k</span>
+            <button class="copy-btn">Copy</button>
+          </div>
+        </div>
+        <div class="qr-box">
+          <div class="qr-grid">
+            <span class="d"></span><span class="d"></span><span class="d"></span><span class="l"></span><span class="d"></span>
+            <span class="d"></span><span class="l"></span><span class="d"></span><span class="d"></span><span class="d"></span>
+            <span class="d"></span><span class="d"></span><span class="l"></span><span class="d"></span><span class="l"></span>
+            <span class="l"></span><span class="d"></span><span class="d"></span><span class="l"></span><span class="d"></span>
+            <span class="d"></span><span class="d"></span><span class="d"></span><span class="l"></span><span class="d"></span>
+          </div>
+          <span class="qr-label">Scan to open</span>
+        </div>
+        <div class="share-options">
+          <div class="share-opt"><div class="icon wa">📱</div>WhatsApp</div>
+          <div class="share-opt"><div class="icon sm">💬</div>SMS</div>
+          <div class="share-opt"><div class="icon em">✉️</div>Email</div>
+          <div class="share-opt"><div class="icon mo">···</div>More</div>
+        </div>
+        <div class="privacy-row">
+          <div>
+            <div class="label">Privacy</div>
+            <div class="sub">Hide weight &amp; allergies</div>
+          </div>
+          <div class="toggle"><div class="knob"></div></div>
+        </div>
+        <div style="padding: 4px 14px;">
+          <button class="btn-outline">Back to Max's profile</button>
+        </div>
+        <div class="home-bar"><div class="bar"></div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══ SCREEN 4: PUBLIC VIEW (NO LOGIN) ═══ -->
+  <div class="phone-wrap">
+    <div class="phone-label">Screen 4 <span class="badge public">Public view</span></div>
+    <div class="phone">
+      <div class="phone-screen">
+        <div class="status-bar">
+          <span>9:42</span>
+          <div class="right">●●●● ᐊ</div>
+        </div>
+        <div class="browser-bar">
+          <span>🔒</span>
+          <span class="url">petbook.iq/max-golden-3f8k</span>
+        </div>
+        <div class="public-hero">
+          <div class="public-avatar">🐕</div>
+        </div>
+        <div class="public-info">
+          <div class="name">Max</div>
+          <div class="breed">Golden Retriever · Male · 3 years</div>
+        </div>
+        <div class="pet-stats">
+          <div class="stat"><div class="val">32 kg</div><div class="label">Weight</div></div>
+          <div class="stat"><div class="val">3/4</div><div class="label">Vaccines</div></div>
+          <div class="stat"><div class="val">1</div><div class="label">Allergy</div></div>
+        </div>
+        <div class="divider"></div>
+        <div class="section-title">Vaccination status</div>
+        <div class="vax-row">
+          <span class="vax-dot green"></span>
+          <span class="vax-name">Rabies</span>
+          <span class="vax-status done">Done</span>
+        </div>
+        <div class="vax-row">
+          <span class="vax-dot green"></span>
+          <span class="vax-name">DHPP</span>
+          <span class="vax-status done">Done</span>
+        </div>
+        <div class="vax-row">
+          <span class="vax-dot green"></span>
+          <span class="vax-name">Bordetella</span>
+          <span class="vax-status done">Done</span>
+        </div>
+        <div class="vax-row">
+          <span class="vax-dot amber"></span>
+          <span class="vax-name">Leptospirosis</span>
+          <span class="vax-status due">Due Jun</span>
+        </div>
+        <div class="divider" style="margin-top:4px;"></div>
+        <div class="reminder-pill">⏰ Next vet visit: 15 Apr 2026</div>
+        <div class="powered-by">Powered by <span>Petbook IQ</span></div>
+        <div class="home-bar"><div class="bar"></div></div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div class="footer">
+  <strong>Petbook IQ</strong> · MVP UI/UX Mockup · Prepared by Shriv ComMedia Solutions
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
